@@ -1,2 +1,0 @@
-print("Welcome to feedback-form")
-print("This is the main program file.")
